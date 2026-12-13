@@ -39,6 +39,7 @@ PAGES = {
     "post-1.html": "blog",
     "post-2.html": "blog",
     "post-3.html": "blog",
+    "post-4.html": "blog",
 }
 
 

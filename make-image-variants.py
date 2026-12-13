@@ -51,6 +51,8 @@ SOURCES = {
     "sandra-and-teddy.jpg": (480, 800),
     # Blog — Signals in Milk, Part 1 (blog card and top of post-2).
     "blog-mastitis.jpg": (480, 800),
+    # Blog — Signals in Milk, Part 2 (blog card and top of post-4).
+    "blog-milk-biomarkers.jpg": (480, 800),
 }
 
 WEBP_QUALITY = 82
